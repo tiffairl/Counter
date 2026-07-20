@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  counter-reset: section;
+}
+
+h2 {
+  counter-increment: section;
+}
+
+h2::before {
+  content: counter(section) ". ";
+}
+</style>
+</head>
+<body>
+
+<h1>CSS Counters step.</h1>
+<h2>We use counter-reset to start it.</h2>
+<h2>We use counter-increment to keep the numbers going.</h2>
+<h2>And we display them using content.</h2>
+
+</body>
+</html>
